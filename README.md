@@ -1,16 +1,41 @@
-## Hi there 👋
+# Rifat Hosen - Local SEO & Google Business Profile Specialist
 
-<!--
-**rifathosenseo/rifathosenseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help medical spas, aesthetics clinics, salons, and other local businesses rank on Google Search and Google Maps - and turn that visibility into calls, bookings, and real customers.
 
-Here are some ideas to get you started:
+**SEO Service Care** - ranked in the Top 10 on Goodfirms' Top SEO Agencies in Bangladesh list (2026).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+
+- **Local SEO** - audits, keyword mapping, service and location pages, technical SEO
+- **Google Business Profile** - categories, services, reviews, photos, posts, Maps visibility
+- **AI Search Visibility (AEO/GEO)** - being cited by Google AI Overviews, ChatGPT Search, and Perplexity
+- **Local Business Growth** - website, content, lead generation, CRM, and monthly reporting
+
+## How I Work
+
+Research first, change second, measure always:
+
+```text
+Discover -> Audit -> Strategy -> Execute -> Measure -> Optimize
+```
+
+Every plan starts from a recorded baseline, every change is logged, and every monthly report names the source and date range behind its numbers. No invented data, no fake reviews, no ranking guarantees.
+
+## My AI Skills Workspace
+
+I run client work with documented AI skills - each one states when to use it, what inputs it needs, and what it must deliver:
+
+**[personal-ai-workspace](https://github.com/rifathosenseo/personal-ai-workspace)** - local-seo, local-business-growth, business-management, and seo-geo-sources skills, with templates and an automatic validation check on every push.
+
+## Tools
+
+Ahrefs - Semrush - Google Search Console - Google Analytics 4 - Screaming Frog - Google Business Profile - WordPress
+
+## Industries
+
+Medical spas - Aesthetics clinics - Salons & spas - Dental & healthcare - Home services - Other local service businesses
+
+## Contact
+
+- Website: https://medicalspavisibility.com
+- GitHub: https://github.com/rifathosenseo
