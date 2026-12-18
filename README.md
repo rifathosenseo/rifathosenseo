@@ -25,7 +25,7 @@ Every plan starts from a recorded baseline, every change is logged, and every mo
 
 I run client work with documented AI skills - each one states when to use it, what inputs it needs, and what it must deliver:
 
-**[personal-ai-workspace](https://github.com/rifathosenseo/personal-ai-workspace)** - 7 skills: local-seo, technical-seo-audit, ai-visibility-audit, seo-geo-sources, seo-reporting, local-business-growth, and business-management, with templates and an automatic validation check on every push.
+**[personal-ai-workspace](https://github.com/rifathosenseo/personal-ai-workspace)** - 8 skills: local-seo, technical-seo-audit, ai-visibility-audit, content-brief, seo-geo-sources, seo-reporting, local-business-growth, and business-management, with templates and an automatic validation check on every push.
 
 ## Tools
 
