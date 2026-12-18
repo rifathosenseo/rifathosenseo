@@ -37,5 +37,6 @@ Medical spas - Aesthetics clinics - Salons & spas - Dental & healthcare - Home s
 
 ## Contact
 
-- Website: https://medicalspavisibility.com
+- Email: rifatseo512@gmail.com
+- Website: https://rifathosen.mystrikingly.com/
 - GitHub: https://github.com/rifathosenseo
